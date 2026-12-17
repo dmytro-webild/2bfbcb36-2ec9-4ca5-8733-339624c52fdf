@@ -33,7 +33,7 @@ const DEFAULT_ITEMS: Service[] = [
     title: "Precision Tailoring",
     description: "Expert re-fitting for jackets, trousers, coats, and luxury everyday wear.",
     button: { text: "Inquire on WhatsApp", href: "https://wa.me/12676806578" },
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797531248606-haibxtrb.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797531248606-haibxtrb.jpg?_wi=1",
     imageAlt: "Precision Tailoring custom pet garment fitting",
   },
   {
