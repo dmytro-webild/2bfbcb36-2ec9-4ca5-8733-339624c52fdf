@@ -73,7 +73,7 @@ const ServicesGhostList = ({
     title: item.title,
     description: item.description,
     button: item.button,
-    imageSrc: item.imageSrc || DEFAULT_ITEMS[idx % DEFAULT_ITEMS.length]?.imageSrc || "photo://custom dressmaking studio",
+    imageSrc: item.imageSrc || DEFAULT_ITEMS[idx % DEFAULT_ITEMS.length]?.imageSrc || "https://img.b2bpic.net/free-photo/high-angle-pink-thread-rolls-with-ribbon-textile_23-2148614737.jpg",
     imageAlt: item.imageAlt || item.title,
   }));
 
