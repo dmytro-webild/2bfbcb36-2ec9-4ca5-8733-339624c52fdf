@@ -54,7 +54,7 @@ const DEFAULT_ITEMS: Service[] = [
     title: "Garment Restyling",
     description: "Transform vintage pieces and family heirlooms into modern tailored silhouettes.",
     button: { text: "Inquire on WhatsApp", href: "https://wa.me/12676806578" },
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386158-50kmz7nt.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797531344129-3nw74s9e.jpg",
     imageAlt: "Garment restyling with tailor scissors and pattern design",
   },
 ];

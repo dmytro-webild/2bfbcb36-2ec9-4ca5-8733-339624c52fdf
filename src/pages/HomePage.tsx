@@ -157,7 +157,7 @@ export default function HomePage() {
             {
               title: "Garment Restyling",
               description: "Transform vintage pieces and family heirlooms into modern tailored silhouettes.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386158-50kmz7nt.jpg?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797531344129-3nw74s9e.jpg",
               imageAlt: "Garment restyling with tailor scissors and pattern design",
               button: {
                 text: "Inquire on WhatsApp",
