@@ -39,7 +39,7 @@ export default function HomePage() {
           tag="01 / Atelier"
           title="Your Vision. Your Style. Perfectly Tailored."
           description="Bespoke dressmaking and precision tailoring crafted for you in Philadelphia."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386156-i87cpo4j.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386156-i87cpo4j.jpg?_wi=2"
           imageAlt="Ana Oliveira, Master Seamstress at her Singer sewing machine"
           images={[
             {
@@ -117,7 +117,7 @@ export default function HomePage() {
             {
               title: "Custom Dressmaking",
               description: "One-of-a-kind gowns crafted from sketch to stitch with luxury fabrics.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386156-i87cpo4j.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386156-i87cpo4j.jpg?_wi=3",
               imageAlt: "Custom Dressmaking by Ana Oliveira at Singer sewing machine",
               button: {
                 text: "Inquire on WhatsApp",
@@ -127,7 +127,7 @@ export default function HomePage() {
             {
               title: "Precision Tailoring",
               description: "Expert re-fitting for jackets, trousers, coats, and luxury everyday wear.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386157-qgs83ftr.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386157-qgs83ftr.jpg?_wi=2",
               imageAlt: "Precision Tailoring on industrial sewing machine",
               button: {
                 text: "Inquire on WhatsApp",
@@ -137,7 +137,7 @@ export default function HomePage() {
             {
               title: "Special Occasion",
               description: "Bespoke evening dresses, gala gowns, and cocktail attire shaped perfectly.",
-              imageSrc: "https://img.b2bpic.net/free-photo/fashionable-modern-rococo-style_23-2151916436.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/fashionable-modern-rococo-style_23-2151916436.jpg?_wi=2",
               imageAlt: "Bespoke evening gowns and special occasion dressmaking",
               button: {
                 text: "Inquire on WhatsApp",
@@ -147,7 +147,7 @@ export default function HomePage() {
             {
               title: "Bridal Alterations",
               description: "Intricate wedding gown fittings, bodice adjustments, and delicate lace repair.",
-              imageSrc: "https://images.pexels.com/photos/36611026/pexels-photo-36611026.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/36611026/pexels-photo-36611026.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=2",
               imageAlt: "Bridal gown alterations and lace fitting",
               button: {
                 text: "Inquire on WhatsApp",
@@ -157,7 +157,7 @@ export default function HomePage() {
             {
               title: "Garment Restyling",
               description: "Transform vintage pieces and family heirlooms into modern tailored silhouettes.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386158-50kmz7nt.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386158-50kmz7nt.jpg?_wi=2",
               imageAlt: "Garment restyling with tailor scissors and pattern design",
               button: {
                 text: "Inquire on WhatsApp",
@@ -178,14 +178,14 @@ export default function HomePage() {
               title: "Bridal",
               category: "Custom Bridal Gowns",
               description: "Custom corset fitting, hand-sewn lace appliqué, and delicate bustle styling for wedding dresses.",
-              imageSrc: "https://images.pexels.com/photos/36611026/pexels-photo-36611026.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              imageSrc: "https://images.pexels.com/photos/36611026/pexels-photo-36611026.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&_wi=3",
               imageAlt: "Intricate bridal gown back lace and fitting"
             },
             {
               title: "Couture",
               category: "Evening Wear",
               description: "Hand-draped champagne silk gowns tailored with precision for galas and special occasions.",
-              imageSrc: "https://img.b2bpic.net/free-photo/fashionable-modern-rococo-style_23-2151916436.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/fashionable-modern-rococo-style_23-2151916436.jpg?_wi=3",
               imageAlt: "Haute couture evening gown fitting"
             },
             {
