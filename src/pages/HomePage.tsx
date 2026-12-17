@@ -288,6 +288,12 @@ export default function HomePage() {
       <div id="contact" data-webild-section="ContactUnderlineForm" data-webild-section-id="ContactUnderlineForm-1" data-section="contact" className="relative z-[45]">
         <ContactUnderlineForm
           title="Book Your Fitting Appointment"
+          email="Anaoliveiradressmaker@gmail.com"
+          phone="(267) 680-6578"
+          instagramHandle="@anaoliveiradressmaker"
+          instagramUrl="https://www.instagram.com/anaoliveiradressmaker"
+          facebookName="Ana Oliveira Dressmaker"
+          facebookUrl="https://www.facebook.com/AnaOliveiraDressmaker"
           fields={[
             {
               name: "name",
@@ -300,7 +306,7 @@ export default function HomePage() {
               name: "email",
               label: "Email address",
               type: "email",
-              placeholder: "contact@anaoliveiradressmaker.com",
+              placeholder: "Anaoliveiradressmaker@gmail.com",
               required: true
             },
             {

@@ -129,11 +129,16 @@ const NavbarMenuPill = ({
                 initial={reduce ? false : { opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, ease: EXPO_OUT, delay: 0.4 }}
-                className="mx-auto mt-auto flex w-[var(--container)] justify-between gap-[1rem] pt-[2rem] font-mono text-[length:var(--text-label)] uppercase"
+                className="mx-auto mt-auto flex w-[var(--container)] flex-wrap items-center justify-between gap-[1rem] pt-[2rem] font-mono text-[length:var(--text-label)] uppercase"
               >
-                <a href={contact.href} className="btn-link normal-case">
-                  {contact.text}
-                </a>
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+                  <a href={contact.href} className="btn-link normal-case">
+                    {contact.text}
+                  </a>
+                  <a href="mailto:Anaoliveiradressmaker@gmail.com" className="btn-link normal-case">
+                    Anaoliveiradressmaker@gmail.com
+                  </a>
+                </div>
                 <p className="text-muted-foreground">{brand}</p>
               </motion.div>
             )}

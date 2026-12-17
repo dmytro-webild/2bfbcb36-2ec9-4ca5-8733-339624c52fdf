@@ -16,7 +16,11 @@ type ContactUnderlineFormProps = {
   button?: { text: string };
   address?: string;
   phone?: string;
+  email?: string;
+  instagramHandle?: string;
   instagramUrl?: string;
+  facebookName?: string;
+  facebookUrl?: string;
   directionsUrl?: string;
   hours?: Array<{ days: string; time: string }>;
   ariaLabel?: string;
@@ -27,7 +31,7 @@ const ContactUnderlineForm = ({
   title = "Tell us what you're building.",
   fields = [
     { name: "name", label: "Your name", placeholder: "Your full name", required: true },
-    { name: "email", label: "Your email", type: "email", placeholder: "you@company.com", required: true },
+    { name: "email", label: "Your email", type: "email", placeholder: "Anaoliveiradressmaker@gmail.com", required: true },
     { name: "company", label: "Company or website", placeholder: "Optional" },
     { name: "message", label: "Project details", type: "textarea", placeholder: "What are you building, and what should change?", required: true },
   ],
@@ -36,7 +40,11 @@ const ContactUnderlineForm = ({
   button = { text: "Send message" },
   address = "8025 Castor Ave, Philadelphia, PA 19152",
   phone = "(267) 680-6578",
-  instagramUrl = "https://www.instagram.com/anaoliveiradressmaker?igsh=MWNrbDJqdTRhbGV3&utm_source=qr",
+  email = "Anaoliveiradressmaker@gmail.com",
+  instagramHandle = "@anaoliveiradressmaker",
+  instagramUrl = "https://www.instagram.com/anaoliveiradressmaker",
+  facebookName = "Ana Oliveira Dressmaker",
+  facebookUrl = "https://www.facebook.com/AnaOliveiraDressmaker",
   directionsUrl = "https://maps.app.goo.gl/PxvQpRNMn8MFBL8s9?g_st=ic",
   hours = [
     { days: "Wednesday–Friday", time: "9 AM–6 PM" },
@@ -193,7 +201,31 @@ const ContactUnderlineForm = ({
                     rel="noopener noreferrer"
                     className="btn-link inline-flex items-center gap-2 border-b border-foreground/30 pb-1 text-sm font-medium transition-colors hover:text-accent"
                   >
-                    <span>Follow on Instagram</span>
+                    <span>Instagram: {instagramHandle}</span>
+                    <svg aria-hidden="true" viewBox="0 0 12 12" className="size-3 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.2">
+                      <path d="M3 9l6-6M4 3h5v5" />
+                    </svg>
+                  </a>
+                )}
+                {facebookUrl && (
+                  <a
+                    href={facebookUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-link inline-flex items-center gap-2 border-b border-foreground/30 pb-1 text-sm font-medium transition-colors hover:text-accent"
+                  >
+                    <span>Facebook: {facebookName}</span>
+                    <svg aria-hidden="true" viewBox="0 0 12 12" className="size-3 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.2">
+                      <path d="M3 9l6-6M4 3h5v5" />
+                    </svg>
+                  </a>
+                )}
+                {email && (
+                  <a
+                    href={`mailto:${email}`}
+                    className="btn-link inline-flex items-center gap-2 border-b border-foreground/30 pb-1 text-sm font-medium transition-colors hover:text-accent"
+                  >
+                    <span>Email: {email}</span>
                     <svg aria-hidden="true" viewBox="0 0 12 12" className="size-3 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.2">
                       <path d="M3 9l6-6M4 3h5v5" />
                     </svg>
@@ -204,7 +236,7 @@ const ContactUnderlineForm = ({
                     href={`tel:+1${phone.replace(/\D/g, "")}`}
                     className="btn-link inline-flex items-center gap-2 border-b border-foreground/30 pb-1 text-sm font-medium transition-colors hover:text-accent"
                   >
-                    <span>Call atelier: {phone}</span>
+                    <span>Cell phone: {phone}</span>
                     <svg aria-hidden="true" viewBox="0 0 12 12" className="size-3 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.2">
                       <path d="M3 9l6-6M4 3h5v5" />
                     </svg>
