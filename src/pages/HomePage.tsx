@@ -39,8 +39,30 @@ export default function HomePage() {
           tag="01 / Atelier"
           title="Your Vision. Your Style. Perfectly Tailored."
           description="Bespoke dressmaking and precision tailoring crafted for you in Philadelphia."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795119314515-k8khf6sp.jpg"
-          imageAlt="Ana Oliveira, Master Dressmaker in her Philadelphia sewing studio"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386156-i87cpo4j.jpg"
+          imageAlt="Ana Oliveira, Master Seamstress at her Singer sewing machine"
+          images={[
+            {
+              src: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386156-i87cpo4j.jpg",
+              alt: "Ana Oliveira smiling at her Singer sewing machine with tailoring shears",
+              caption: "Master Seamstress & Atelier Studio"
+            },
+            {
+              src: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386157-qgs83ftr.jpg",
+              alt: "Ana Oliveira stitching fabric on industrial sewing machine with fine threads",
+              caption: "Precision Machine Tailoring"
+            },
+            {
+              src: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386158-q97lqwyh.jpg",
+              alt: "Ana Oliveira working at her illuminated studio workstation",
+              caption: "Studio Workstation & Craft"
+            },
+            {
+              src: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386158-50kmz7nt.jpg",
+              alt: "Ana Oliveira holding tailor scissors with measuring tape ready for custom fitting",
+              caption: "Custom Fitting & Pattern Design"
+            }
+          ]}
           portraitBadge="Ana Oliveira"
           primaryButton={{
             text: "Book appointment",
