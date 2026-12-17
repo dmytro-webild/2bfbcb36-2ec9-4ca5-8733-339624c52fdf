@@ -117,8 +117,8 @@ export default function HomePage() {
             {
               title: "Custom Dressmaking",
               description: "One-of-a-kind gowns crafted from sketch to stitch with luxury fabrics.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797530386156-i87cpo4j.jpg?_wi=3",
-              imageAlt: "Custom Dressmaking by Ana Oliveira at Singer sewing machine",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1797531455505-on2t7e5p.jpg?_wi=3",
+              imageAlt: "Custom dressmaking and tailoring fitting",
               button: {
                 text: "Inquire on WhatsApp",
                 href: "https://wa.me/12676806578"
