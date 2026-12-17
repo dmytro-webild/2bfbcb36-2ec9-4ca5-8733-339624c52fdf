@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion, useReducedMotion, AnimatePresence } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
@@ -8,6 +8,12 @@ import Media from "@/components/kit/Media";
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 type Button = { text: string; href: string };
+
+export type HeroImageItem = {
+  src: string;
+  alt: string;
+  caption?: string;
+};
 
 type HeroShapeSplitProps = {
   tag?: string;
@@ -21,6 +27,7 @@ type HeroShapeSplitProps = {
   scrollLabel?: string;
   imageSrc?: string;
   imageAlt?: string;
+  images?: HeroImageItem[];
   portraitBadge?: string;
   introDelay?: number;
   ariaLabel?: string;
@@ -76,6 +83,7 @@ const HeroShapeSplit = ({
   scrollLabel = "Scroll to discover",
   imageSrc,
   imageAlt,
+  images,
   portraitBadge = "Ana Oliveira",
   introDelay = 0,
   ariaLabel,
@@ -86,6 +94,16 @@ const HeroShapeSplit = ({
   const [go, setGo] = useState(introDelay <= 0);
   const tagChars = Array.from(tag);
   const words = title.trim().split(/\s+/).filter(Boolean);
+
+  const heroImages: HeroImageItem[] =
+    images && images.length > 0
+      ? images
+      : imageSrc
+      ? [{ src: imageSrc, alt: imageAlt ?? "Ana Oliveira in her Philadelphia atelier", caption: "Master Dressmaker" }]
+      : [];
+
+  const [activeImgIndex, setActiveImgIndex] = useState(0);
+  const currentImg = heroImages[activeImgIndex] ?? heroImages[0];
 
   const buttonsList = [
     primaryButton,
@@ -168,31 +186,96 @@ const HeroShapeSplit = ({
             )}
           </div>
 
-          {imageSrc && (
+          {heroImages.length > 0 && currentImg && (
             <motion.div
               initial={reduce ? false : { opacity: 0, scale: 0.94, y: 20 }}
               animate={go ? { opacity: 1, scale: 1, y: 0 } : undefined}
               transition={{ duration: slow * 1.2, ease, delay: 0.35 }}
-              className="relative z-10 mt-[2.5rem] w-full max-w-[28rem] self-center lg:mt-0 lg:w-[46%] lg:max-w-none lg:self-auto"
+              className="relative z-10 mt-[2.5rem] w-full max-w-[28rem] self-center lg:mt-0 lg:w-[46%] lg:max-w-none lg:self-auto flex flex-col gap-3"
             >
               <div className="relative overflow-hidden rounded-2xl border border-[var(--primary-cta)]/30 kit-glass p-2.5 sm:p-3 shadow-2xl backdrop-blur-md">
-                <div className="relative aspect-[4/4.5] w-full overflow-hidden rounded-xl">
-                  <Media
-                    src={imageSrc}
-                    alt={imageAlt ?? "Ana Oliveira in her Philadelphia atelier"}
-                    className="size-full object-cover object-top transition-transform duration-700 hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
-                  <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3 rounded-lg border border-white/10 bg-black/60 backdrop-blur-md p-3 text-white">
+                <div className="relative aspect-[4/4.5] w-full overflow-hidden rounded-xl bg-black/40">
+                  <AnimatePresence mode="wait">
+                    <motion.div
+                      key={currentImg.src}
+                      initial={{ opacity: 0, scale: 1.02 }}
+                      animate={{ opacity: 1, scale: 1 }}
+                      exit={{ opacity: 0 }}
+                      transition={{ duration: 0.35 }}
+                      className="absolute inset-0"
+                    >
+                      <Media
+                        src={currentImg.src}
+                        alt={currentImg.alt}
+                        className="size-full object-cover object-top transition-transform duration-700 hover:scale-105"
+                      />
+                    </motion.div>
+                  </AnimatePresence>
+
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent pointer-events-none z-10" />
+
+                  {heroImages.length > 1 && (
+                    <div className="absolute inset-x-2 top-1/2 -translate-y-1/2 flex justify-between pointer-events-none z-20">
+                      <button
+                        type="button"
+                        onClick={() => setActiveImgIndex((prev) => (prev - 1 + heroImages.length) % heroImages.length)}
+                        aria-label="Previous photo"
+                        className="pointer-events-auto rounded-full bg-black/60 p-2 text-white/80 hover:text-white hover:bg-black/90 backdrop-blur-md transition-all border border-white/10"
+                      >
+                        <svg aria-hidden="true" className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+                          <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
+                        </svg>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setActiveImgIndex((prev) => (prev + 1) % heroImages.length)}
+                        aria-label="Next photo"
+                        className="pointer-events-auto rounded-full bg-black/60 p-2 text-white/80 hover:text-white hover:bg-black/90 backdrop-blur-md transition-all border border-white/10"
+                      >
+                        <svg aria-hidden="true" className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+                          <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                        </svg>
+                      </button>
+                    </div>
+                  )}
+
+                  <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3 rounded-lg border border-white/10 bg-black/70 backdrop-blur-md p-3 text-white z-20">
                     <div className="min-w-0">
                       <p className="font-semibold text-sm tracking-wide truncate">{portraitBadge}</p>
-                      <p className="font-mono text-xs text-white/70 truncate">Master Dressmaker • Philadelphia, PA</p>
+                      <p className="font-mono text-xs text-white/70 truncate">
+                        {currentImg.caption ? `${currentImg.caption} • Philadelphia, PA` : "Master Seamstress • Philadelphia, PA"}
+                      </p>
                     </div>
                     <span className="shrink-0 flex items-center gap-1 rounded-full bg-[var(--primary-cta)]/20 px-2.5 py-1 font-mono text-[10px] text-[var(--primary-cta)] border border-[var(--primary-cta)]/40">
                       ★ 5.0 Rated
                     </span>
                   </div>
                 </div>
+
+                {heroImages.length > 1 && (
+                  <div className="mt-3 grid grid-cols-4 gap-2">
+                    {heroImages.map((img, idx) => (
+                      <button
+                        key={img.src}
+                        type="button"
+                        onClick={() => setActiveImgIndex(idx)}
+                        aria-label={`View photo ${idx + 1}: ${img.caption ?? img.alt}`}
+                        className={cn(
+                          "relative aspect-[4/3] overflow-hidden rounded-lg border transition-all duration-200 focus:outline-none",
+                          idx === activeImgIndex
+                            ? "border-[var(--primary-cta)] ring-2 ring-[var(--primary-cta)]/50 scale-[1.02]"
+                            : "border-white/10 opacity-60 hover:opacity-100 hover:border-white/30"
+                        )}
+                      >
+                        <Media
+                          src={img.src}
+                          alt={img.alt}
+                          className="size-full object-cover object-top"
+                        />
+                      </button>
+                    ))}
+                  </div>
+                )}
               </div>
             </motion.div>
           )}
