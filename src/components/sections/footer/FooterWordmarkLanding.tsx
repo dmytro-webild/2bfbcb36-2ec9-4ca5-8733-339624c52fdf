@@ -79,7 +79,7 @@ export default function FooterWordmarkLanding({
                     href={link.href}
                     target={isExternal ? "_blank" : undefined}
                     rel={isExternal ? "noopener noreferrer" : undefined}
-                    className="btn-link w-[clamp(10rem,15vw,12.5rem)] justify-between border-b border-border pb-[12px] pt-[12px]"
+                    className="btn-link min-w-[10rem] max-w-full gap-3 justify-between border-b border-border pb-[12px] pt-[12px]"
                   >
                     <p className="whitespace-nowrap">{link.text}</p>
                     <svg viewBox="0 0 20 20" aria-hidden="true" className="size-[16px] shrink-0" fill="none" stroke="currentColor" strokeWidth="1.5">

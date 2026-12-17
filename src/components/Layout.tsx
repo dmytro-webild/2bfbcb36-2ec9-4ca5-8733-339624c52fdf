@@ -44,20 +44,24 @@ export default function Layout() {
           brand="Ana Oliveira Dressmaker"
           links={[
             {
-              text: "Instagram",
-              href: "https://www.instagram.com/anaoliveiradressmaker?igsh=MWNrbDJqdTRhbGV3&utm_source=qr"
+              text: "Instagram @anaoliveiradressmaker",
+              href: "https://www.instagram.com/anaoliveiradressmaker"
             },
             {
-              text: "Get Directions",
-              href: "https://maps.app.goo.gl/PxvQpRNMn8MFBL8s9?g_st=ic"
+              text: "Facebook: Ana Oliveira Dressmaker",
+              href: "https://www.facebook.com/AnaOliveiraDressmaker"
             },
             {
-              text: "WhatsApp",
-              href: "https://wa.me/12676806578"
+              text: "Anaoliveiradressmaker@gmail.com",
+              href: "mailto:Anaoliveiradressmaker@gmail.com"
             },
             {
               text: "Call (267) 680-6578",
               href: "tel:+12676806578"
+            },
+            {
+              text: "Get Directions",
+              href: "https://maps.app.goo.gl/PxvQpRNMn8MFBL8s9?g_st=ic"
             }
           ]}
           tagline="Expert tailoring and bespoke dressmaking in Philadelphia."
