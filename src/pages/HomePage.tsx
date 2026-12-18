@@ -305,7 +305,7 @@ export default function HomePage() {
               name: "name",
               label: "Full name",
               type: "text",
-              placeholder: "ANA OLIVEIRA",
+              placeholder: "Ana Oliveira",
               required: true
             },
             {
