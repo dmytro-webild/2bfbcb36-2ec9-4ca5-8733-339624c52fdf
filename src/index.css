@@ -10,15 +10,15 @@
 /* webild:theme-ai */
 :root {
   --btn-hover: #f0efe6;
-  --primary-cta: #fefefe;
-  --primary-cta-text: #000000;
-  --secondary-cta: #141414;
-  --secondary-cta-text: #fefefe;
-  --background-accent: #10b981;
+  --primary-cta: #16170f;
+  --primary-cta-text: #f0efe6;
+  --secondary-cta: #e4e2d5;
+  --secondary-cta-text: #16170f;
+  --background-accent: #4f5a14;
 
-  --background: #000000;
-  --foreground: #fefefe;
-  --card: #141414;
+  --background: #f0efe6;
+  --foreground: #16170f;
+  --card: #e4e2d5;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,20 +26,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #141414;
-  --muted-foreground: #9a9a9a;
+  --muted: #e4e2d5;
+  --muted-foreground: #5a5a4b;
   --accent: var(--background-accent);
-  --accent-foreground: #000000;
-  --deep: #000000;
-  --deep-foreground: #fefefe;
+  --accent-foreground: #ffffff;
+  --deep: #e9e8dd;
+  --deep-foreground: #16170f;
   --destructive: #e5484d;
   --destructive-foreground: #161616;
-  --border: #1e1e1e;
+  --border: #d2cfbf;
   --input: #333333;
   --ring: var(--primary-cta);
-  --tint-1: #085d41;
-  --tint-2: #06412d;
-  --tint-3: #03251a;
+  --tint-1: #c4c896;
+  --tint-2: #d7d9b8;
+  --tint-3: #e3e4cd;
   --strand-tint: var(--tint-1);
   --glow: var(--accent);
   --glass: var(--background);
@@ -396,15 +396,15 @@
 [data-tone="deep"] {
   --background: var(--deep);
   --foreground: var(--deep-foreground);
-  --card: #141414;
+  --card: #e4e2d5;
   --card-foreground: var(--deep-foreground);
   --primary: var(--deep-foreground);
   --primary-foreground: var(--deep);
   --secondary: #1c1914;
   --secondary-foreground: var(--deep-foreground);
-  --muted: #141414;
-  --muted-foreground: #9a9a9a;
-  --border: #1e1e1e;
+  --muted: #e4e2d5;
+  --muted-foreground: #5a5a4b;
+  --border: #d2cfbf;
   --input: #4c4a47;
   --ring: var(--deep-foreground);
   background-color: var(--background);
