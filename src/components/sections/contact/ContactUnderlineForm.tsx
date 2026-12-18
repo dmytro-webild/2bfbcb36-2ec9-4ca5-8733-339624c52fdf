@@ -23,6 +23,7 @@ type ContactUnderlineFormProps = {
   facebookUrl?: string;
   directionsUrl?: string;
   hours?: Array<{ days: string; time: string }>;
+  lunchBreak?: string;
   ariaLabel?: string;
   className?: string;
 };
@@ -47,10 +48,11 @@ const ContactUnderlineForm = ({
   facebookUrl = "https://www.facebook.com/AnaOliveiraDressmaker",
   directionsUrl = "https://maps.app.goo.gl/PxvQpRNMn8MFBL8s9?g_st=ic",
   hours = [
-    { days: "Wednesday–Friday", time: "9 AM–6 PM" },
-    { days: "Saturday", time: "9:30 AM–4 PM" },
-    { days: "Sunday–Tuesday", time: "Closed" },
+    { days: "Monday – Friday", time: "9:00 AM – 6:00 PM" },
+    { days: "Saturday", time: "9:30 AM – 4:00 PM" },
+    { days: "Sunday", time: "Closed (Day off)" },
   ],
+  lunchBreak = "Daily Lunch Break: 12:00 PM – 1:00 PM",
   ariaLabel,
   className,
 }: ContactUnderlineFormProps) => {
@@ -245,19 +247,27 @@ const ContactUnderlineForm = ({
               </div>
             </div>
 
-            {hours && hours.length > 0 && (
+            {((hours && hours.length > 0) || lunchBreak) && (
               <div>
                 <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
                   Atelier Hours
                 </p>
-                <div className="mt-3 flex flex-col gap-2 font-mono text-sm">
-                  {hours.map((h, i) => (
-                    <div key={i} className="flex justify-between border-b border-foreground/10 pb-1">
-                      <span className="text-muted-foreground">{h.days}</span>
-                      <span className="font-medium">{h.time}</span>
-                    </div>
-                  ))}
-                </div>
+                {hours && hours.length > 0 && (
+                  <div className="mt-3 flex flex-col gap-2 font-mono text-sm">
+                    {hours.map((h, i) => (
+                      <div key={i} className="flex justify-between border-b border-foreground/10 pb-1">
+                        <span className="text-muted-foreground">{h.days}</span>
+                        <span className="font-medium">{h.time}</span>
+                      </div>
+                    ))}
+                  </div>
+                )}
+                {lunchBreak && (
+                  <div className="mt-3 flex items-center gap-2 font-mono text-xs text-muted-foreground pt-1">
+                    <span className="inline-block size-1.5 rounded-full bg-accent" />
+                    <span>{lunchBreak}</span>
+                  </div>
+                )}
               </div>
             )}
           </motion.div>

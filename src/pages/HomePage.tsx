@@ -294,12 +294,18 @@ export default function HomePage() {
           instagramUrl="https://www.instagram.com/anaoliveiradressmaker"
           facebookName="Ana Oliveira Dressmaker"
           facebookUrl="https://www.facebook.com/AnaOliveiraDressmaker"
+          hours={[
+            { days: "Monday – Friday", time: "9:00 AM – 6:00 PM" },
+            { days: "Saturday", time: "9:30 AM – 4:00 PM" },
+            { days: "Sunday", time: "Closed (Day off)" }
+          ]}
+          lunchBreak="Daily Lunch Break: 12:00 PM – 1:00 PM"
           fields={[
             {
               name: "name",
               label: "Full name",
               type: "text",
-              placeholder: "Ana Silva",
+              placeholder: "ANA OLIVEIRA",
               required: true
             },
             {
