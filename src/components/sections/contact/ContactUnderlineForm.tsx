@@ -31,7 +31,7 @@ type ContactUnderlineFormProps = {
 const ContactUnderlineForm = ({
   title = "Tell us what you're building.",
   fields = [
-    { name: "name", label: "Your name", placeholder: "Your full name", required: true },
+    { name: "name", label: "Your name", placeholder: "Ana Oliveira", required: true },
     { name: "email", label: "Your email", type: "email", placeholder: "Anaoliveiradressmaker@gmail.com", required: true },
     { name: "company", label: "Company or website", placeholder: "Optional" },
     { name: "message", label: "Project details", type: "textarea", placeholder: "What are you building, and what should change?", required: true },
