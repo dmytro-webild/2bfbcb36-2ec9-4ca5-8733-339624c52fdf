@@ -6,10 +6,12 @@ import TestimonialPortraitQuote from "@/components/sections/testimonial/Testimon
 import ContactUnderlineForm from "@/components/sections/contact/ContactUnderlineForm";
 import ModelStage from "@/components/kit/ModelStage";
 import LoaderWordmarkHandoff from "@/components/loaders/LoaderWordmarkHandoff";
+import StrandField from "@/components/kit/StrandField";
 
 export default function HomePage() {
   return (
     <>
+      <StrandField />
       <ModelStage
         shape="ribbon"
         fixed={{

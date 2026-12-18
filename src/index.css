@@ -40,6 +40,7 @@
   --tint-1: #c4c896;
   --tint-2: #d7d9b8;
   --tint-3: #e3e4cd;
+  --strand-tint: var(--tint-1);
   --glow: var(--accent);
   --glass: var(--background);
   --accent-glass: #4f5a14e8;
