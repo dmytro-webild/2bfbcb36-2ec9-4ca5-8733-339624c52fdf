@@ -4,6 +4,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import Media from "@/components/kit/Media";
+import WaveLinesBackground from "@/components/backgrounds/WaveLinesBackground";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -129,6 +130,7 @@ const HeroShapeSplit = ({
       aria-label={ariaLabel ?? "Intro"}
       className={cn("relative overflow-x-clip text-foreground", className)}
     >
+      <WaveLinesBackground />
       <div className="relative min-h-svh overflow-hidden">
         <div className="relative mx-auto flex min-h-svh w-[var(--container)] flex-col justify-center pb-[clamp(4rem,12svh,7rem)] pt-[clamp(6.5rem,15svh,10rem)] lg:flex-row lg:items-center lg:justify-between lg:pt-[clamp(7rem,17svh,10rem)]">
           <div className="relative z-10 flex flex-col items-start lg:w-1/2 lg:pr-[var(--gap)]">
@@ -193,8 +195,8 @@ const HeroShapeSplit = ({
               transition={{ duration: slow * 1.2, ease, delay: 0.35 }}
               className="relative z-10 mt-[2.5rem] w-full max-w-[28rem] self-center lg:mt-0 lg:w-[46%] lg:max-w-none lg:self-auto flex flex-col gap-3"
             >
-              <div className="relative overflow-hidden rounded-2xl border border-[var(--primary-cta)]/30 kit-glass p-2.5 sm:p-3 shadow-2xl backdrop-blur-md">
-                <div className="relative aspect-[4/4.5] w-full overflow-hidden rounded-xl bg-black/40">
+              <div className="relative overflow-hidden rounded-[var(--radius-card)] border border-foreground/15 kit-glass p-2.5 sm:p-3 shadow-xl backdrop-blur-md">
+                <div className="relative aspect-[4/4.5] w-full overflow-hidden rounded-[var(--radius-image)] bg-black/40">
                   <AnimatePresence mode="wait">
                     <motion.div
                       key={currentImg.src}
@@ -239,7 +241,7 @@ const HeroShapeSplit = ({
                     </div>
                   )}
 
-                  <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3 rounded-lg border border-white/10 bg-black/70 backdrop-blur-md p-3 text-white z-20">
+                  <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3 rounded-[var(--radius-card)] border border-white/10 bg-black/70 backdrop-blur-md p-3 text-white z-20">
                     <div className="min-w-0">
                       <p className="font-semibold text-sm tracking-wide truncate">{portraitBadge}</p>
                       <p className="font-mono text-xs text-white/70 truncate">
